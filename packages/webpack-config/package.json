@@ -1,0 +1,10 @@
+{
+  "name": "@instrument/webpack-config",
+  "version": "0.0.0",
+  "private": true,
+  "main": "src/index.js",
+  "dependencies": {
+    "html-webpack-plugin": "*",
+    "webpack": "*"
+  }
+}

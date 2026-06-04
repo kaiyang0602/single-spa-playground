@@ -1,0 +1,25 @@
+{
+  "name": "@instrument/container",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --project tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@instrument/config": "workspace:*",
+    "next": "*",
+    "react": "*",
+    "react-dom": "*",
+    "single-spa": "*",
+    "systemjs": "*"
+  },
+  "devDependencies": {
+    "@types/node": "*",
+    "@types/react": "*",
+    "@types/react-dom": "*",
+    "typescript": "*"
+  }
+}

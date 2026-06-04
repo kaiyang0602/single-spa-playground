@@ -1,0 +1,15 @@
+[tasks.config-api]
+description = "Run the Nest config API"
+run = "pnpm dev:config-api"
+
+[tasks.dashboard]
+description = "Run the dashboard micro-frontend"
+run = "pnpm dev:dashboard"
+
+[tasks.container]
+description = "Run the Next.js container shell"
+run = "pnpm dev:container"
+
+[tasks.dev]
+description = "Run all local development services in parallel"
+depends = ["config-api", "dashboard", "container"]
